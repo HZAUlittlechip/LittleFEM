@@ -1,0 +1,14 @@
+build/
+build*/
+out/
+.vs/
+CMakeSettings.json
+FEM/out/heat_data/
+FEM/out/poisson_data.txt
+out/build/
+*.user
+*.suo
+*.vcxproj.user
+*.exe
+*.obj
+*.pdb
